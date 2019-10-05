@@ -22,9 +22,39 @@ __pycache__
 /static
 .DS_Store</code></pre>
 
-adding one line @ line 42 of misdj002/misdj/settings.py
+七步驟組合拳
+
+<pre><code>
+1. pip install django-import-export
+2. edit misdj/settings.py
+3. edit note/models.py
+4. ./manage.py makemigrations
+5. ./manage.py migrate
+6. edit note/admin.py
+7. ./manage.py runserver
+
+then visit /admin again, to see what happened</code></pre>
+
+補充：
+bq. 2. adding one line @ line 42 of misdj002/misdj/settings.py
 <pre><code>
     'note', # 加入 note 功能
     'import_export', # 加入 import_export 功能
 </code></pre>
 
+bq. 3. 複製 coding @ https://github.com/twoutlook/misdj002/blob/master/note/models.py
+<pre><code>
+from django.db import models
+
+
+
+class Note(models.Model):
+    seq = models.IntegerField(default=0)
+    subject = models.CharField(max_length=200)
+    detail = models.TextField(null=True, blank=True)
+
+    def __str__(self):
+        return self.subject
+
+        
+</code></pre>
