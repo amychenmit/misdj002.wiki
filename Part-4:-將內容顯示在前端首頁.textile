@@ -1,0 +1,38 @@
+Create new file 'urls.py' under misdj002/note
+
+<pre><code>
+from django.urls import path
+from . import views
+app_name = 'note'
+
+urlpatterns = [
+    path('', views.index, name='index'),
+]
+</code></pre>
+
+edit views.py
+<pre><code>
+from django.shortcuts import render
+
+from .models import Note
+def index(request):
+    list = Note.objects.all()
+    context = {'list': list}
+    return render(request, 'note/index.html', context)
+</code></pre>
+
+new file templates/note/index.html
+<pre><code>
+<h1>我的Note</h1>
+</code></pre>
+
+edit misdj/urls.py
+<pre><code>
+from django.contrib import admin
+from django.urls import path,include, #讓NOTE在網頁上顯示
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('', include('note.urls')), #讓NOTE在網頁上顯示
+]
+</code></pre>
