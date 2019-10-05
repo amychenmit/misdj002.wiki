@@ -63,6 +63,12 @@ class Note(models.Model):
 
 <pre><code>
 ls -l
-source ../venv/bin/activate
-
+source ../venv/bin/activate # source 運行，兩個資料夾前的 venv... 
+./manage.py makemigrations
+./manage.py migrate
+./manage.py makemigrations
+./manage.py runserver
 </code></pre>
+
+【歡呼】編輯內文區在後台可以使用！
+
