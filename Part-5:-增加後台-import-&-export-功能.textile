@@ -44,8 +44,7 @@ bq. 2. adding one line @ line 42 of misdj002/misdj/settings.py
 
 bq. 3. 複製 coding @ https://github.com/twoutlook/misdj002/blob/master/note/models.py
 
-<pre><code>
-from django.db import models
+<pre><code>from django.db import models
 
 
 
