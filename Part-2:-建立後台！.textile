@@ -2,15 +2,19 @@
 
 
 再開啟另一個 Terminal，啟動虛擬環境：
-<pre><code>. venv/bin/activate</code></pre>
+<pre><code>
 #確定到有虛擬資料夾的位置再啟動
+. venv/bin/activate</code></pre>
+
+
 
 ?___? 這是在做啥咪
 <pre><code>
 ./manage.py migrate
 (venv) $ ./manage.py createsuperuser
 
-#manage.py: 一个让你用各种方式管理 Django 项目的命令行工具。你可以阅读 django-admin and manage.py 获取所有 manage.py 的细节。
+#manage.py: 一个让你用各种方式管理 Django 项目的命令行工具。
+获取所有 manage.py 的细节: https://docs.djangoproject.com/zh-hans/2.2/ref/django-admin/
 </code></pre>
 
 ###用戶名自己設定
