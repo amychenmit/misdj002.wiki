@@ -58,3 +58,6 @@ class Note(models.Model):
 
         
 </code></pre>
+
+測試 import & export 功能＾＿＾
+並且確認前台也同步更新
