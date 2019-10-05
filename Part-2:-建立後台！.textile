@@ -33,16 +33,23 @@ bq. 確定基礎 function 可以運作
 同步 github 和 終端機
 
 bq. create a new repository name it misdj003
-bq. 複製 command line *一定要複製你自己的喔～
-bq. 成功後 github 會有一個檔案『README』
+bq. 複製 command line *一定要複製你自己的喔～輸入至終端機
+bq. 成功後 github 會有一個檔案『README』，代表已經連結成功
 
-把本機的東西同步到 git
+把本機的東西持續同步到 git
 <pre><code>
 git add .
 git status
 git commit -m"INIT"
 git push -u origin master
 
-#misdj 資料夾、db.sqlite3、manage.py 都更新上去了！
+#misdj 資料夾、db.sqlite3、manage.py 都更新到 github 了！
 </code></pre>
+git add . --> .=all , add all file to 暫存區
+git status --> 確定狀態
+git commit -m"INIT" --> commit 提交, m"INIT" memo 做了什麼事情，之後就可以檢查：Ｄ！
+bq. https://gitbook.tw/chapters/using-git/add-to-git.html
+
+如果是要上傳現存專案，則依照「push an existing repository from the command line」選項進行。
+也就是裡面說的『
 
