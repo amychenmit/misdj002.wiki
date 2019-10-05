@@ -1,8 +1,9 @@
 課前準備：
-* 安裝 Python --> 確認版本 $python3 , 確認ok就可以 $quit()
-* 安裝 git
+* 安裝 Python --> https://tutorial.djangogirls.org/en/installation/#virtual-environment
+#確認版本 $python3 , 確認ok就可以 $quit()
+* 安裝 git --> 
 * 註冊 github 帳號
-* 安裝 編輯器 visualstudio: https://code.visualstudio.com/Download
+* 安裝 編輯器 visualstudio --> https://code.visualstudio.com/Download
 
 
 <pre><code>
@@ -42,5 +43,13 @@ pip install --upgrade pip
 #更新 pip
 
 tree misdj
-#確定檔案狀態
+#OR
+cd misdj
+pwd
+
+#確定檔案狀態＆位置 /Users/chenmeijun/misdj/misdj
 </code></pre>
+
+開啟 Server
+<pre><code>./manage.py runserver</code></pre>
+#關閉 $Control+C
