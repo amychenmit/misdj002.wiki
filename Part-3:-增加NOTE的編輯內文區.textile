@@ -39,7 +39,30 @@ git remote -v 即可確認是否連結成功。
 - git status
 - git push -u origin master</code></pre>
 
-Q.這個時候 002 的readme資料夾裡面有 001 & 002 的圖?
-
 -----------------------------------------------------------
 
+Edit README:
+<pre><code>
+#misdj001
+#misdj002 進入下一階段（歡呼）
+</code></pre>
+
+Edit misdj002/note/models.py:
+<pre><code>
+from django.db import models
+
+
+
+class Note(models.Model):
+    subject = models.CharField(max_length=200)
+    detail = models.TextField(null=True, blank=True), #增加NOTE文本編輯區
+
+    def __str__(self):
+        return self.subject
+</code></pre>
+
+<pre><code>
+ls -l
+source ../venv/bin/activate
+
+</code></pre>
