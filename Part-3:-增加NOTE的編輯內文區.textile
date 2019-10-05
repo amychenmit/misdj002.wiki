@@ -16,4 +16,30 @@ cp -R misdj001 misdj002
 </code></pre>
 ?這裡的 R 是指 Recursively?
 
-再次在 github 創立 002 的 repository 並串連。
+取消與 001 的遠端關係
+<pre><code>
+cd misdj002 #先到002資料夾
+git remote -v #確認一下remote的情形
+rm -fr .git #解除遠端關係
+git remote -v #再次確認remote關係
+</code></pre>
+
+再次在 github 創立 002 的 repository 並讓彼此串連
+
+bq. create a new repository name it misdj003
+複製 command line *一定要複製你自己的喔～輸入至終端機
+成功後確認 github 有 readme 資料
+git remote -v 即可確認是否連結成功。
+
+再把本機的資料更新上去：
+
+<pre><code>- git add .
+- git status
+- git commit -m"你的註釋"
+- git status
+- git push -u origin master</code></pre>
+
+Q.這個時候 002 的readme資料夾裡面有 001 & 002 的圖?
+
+-----------------------------------------------------------
+
