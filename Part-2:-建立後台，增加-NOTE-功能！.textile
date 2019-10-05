@@ -111,3 +111,14 @@ admin.site.register(Note)
 
 到後台看是否有增加 note 功能
 http://127.0.0.1:8000/admin
+
+
+### 將本地代碼上傳到 github 的組合拳 
+<pre><code>
+- git add .
+- git status
+- git commit -m"你的註釋"
+- git status
+- git push -u origin master
+</code></pre>
+
