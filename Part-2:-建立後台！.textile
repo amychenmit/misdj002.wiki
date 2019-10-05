@@ -31,9 +31,18 @@ bq. 底下的『有效』和『人員狀態』要打勾
 bq. 確定基礎 function 可以運作
 
 同步 github 和 終端機
+
 bq. create a new repository name it misdj003
 bq. 複製 command line *一定要複製你自己的喔～
 bq. 成功後 github 會有一個檔案『README』
 
+把本機的東西同步到 git
+<pre><code>
+git add .
+git status
+git commit -m"INIT"
+git push -u origin master
 
+#misdj 資料夾、db.sqlite3、manage.py 都更新上去了！
+</code></pre>
 
