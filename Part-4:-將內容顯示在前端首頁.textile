@@ -27,6 +27,7 @@ new file templates/note/index.html
 </code></pre>
 
 edit misdj/urls.py
+#橘色的字不要動喔～
 <pre><code>
 from django.contrib import admin
 from django.urls import path,include, #讓NOTE在網頁上顯示
@@ -36,3 +37,6 @@ urlpatterns = [
     path('', include('note.urls')), #讓NOTE在網頁上顯示
 ]
 </code></pre>
+
+可以查看前端，應該就成功啦～
+http://127.0.0.1:8000/
