@@ -1,1 +1,19 @@
-代編輯啦
+下載已存在的『倉庫』並遠端它：
+
+<pre><code>
+git clone https://github.com/amychenmit/misdj001.git
+cd misdj001
+git remote -v
+
+#這表示這裡的版本控制
+</code></pre>
+
+bq. 欲瞭解目前已加進來的遠端版本控制倉庫，可執行 git remote 命令。 它會列出當初加入遠端版本控制倉庫時指定的名稱。 若目前所在版本控制倉庫是從其它版本控制倉庫複製過來的，至少應該看到 origin，也就是 Git 複製版本控制倉庫時預設名字
+
+複製在本機 001 的項目並命名為 002
+<pre><code>
+cp -R misdj001 misdj002
+</code></pre>
+?這裡的 R 是指 Recursively?
+
+再次在 github 創立 002 的 repository 並串連。
