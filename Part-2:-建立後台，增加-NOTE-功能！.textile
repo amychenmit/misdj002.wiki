@@ -113,7 +113,7 @@ admin.site.register(Note)
 http://127.0.0.1:8000/admin
 
 
-### 將本地代碼上傳到 github 的組合拳 
+將本地代碼上傳到 github 的組合拳 
 <pre><code>
 - git add .
 - git status
