@@ -1,10 +1,3 @@
-轉換語言
-
-<pre><code>edit settings.py
-
-LANGUAGE_CODE = 'zh-hans'</code></pre>
-#繁體中文: hant
-
 將依照這個節奏：https://tutorial.djangogirls.org/en/django_start_project/
 
 
