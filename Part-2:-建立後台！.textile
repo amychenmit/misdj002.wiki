@@ -22,19 +22,19 @@
 </code></pre>
 
 bq. ###用戶名自己設定
-bq. 創一個管理員帳號，建好了以後，用剛才的帳密登入：
-bq. http://127.0.0.1:8000/admin/login/?next=/admin/
+創一個管理員帳號，建好了以後，用剛才的帳密登入：
+http://127.0.0.1:8000/admin/login/?next=/admin/
 
 bq. 再新增一個用戶叫 user01 
-bq. 底下的『有效』和『人員狀態』要打勾
+底下的『有效』和『人員狀態』要打勾
 
 bq. 確定基礎 function 可以運作
 
 同步 github 和 終端機
 
 bq. create a new repository name it misdj003
-bq. 複製 command line *一定要複製你自己的喔～輸入至終端機
-bq. 成功後 github 會有一個檔案『README』，代表已經連結成功
+複製 command line *一定要複製你自己的喔～輸入至終端機
+成功後 github 會有一個檔案『README』，代表已經連結成功
 
 把本機的東西持續同步到 git
 <pre><code>
@@ -47,16 +47,53 @@ git push -u origin master
 </code></pre>
 
 bq. git add . --> .=all , add all file to 暫存區
-bq. git status --> 確定狀態
-bq. git commit -m"INIT" --> commit 提交, m"INIT" memo 做了什麼事情，之後就可以檢查：Ｄ！
-bq. https://gitbook.tw/chapters/using-git/add-to-git.html
+git status --> 確定狀態
+git commit -m"INIT" --> commit 提交, m"INIT" memo 做了什麼事情，之後就可以檢查：Ｄ！
+https://gitbook.tw/chapters/using-git/add-to-git.html
 
 bq. 如果是要上傳現存專案，則依照「push an existing repository from the command line」選項進行。
-bq. 也就是裡面說的『git push -u origin master』
+也就是裡面說的『git push -u origin master』
 
 @misdj directory
 <pre><code>./manage.py startapp note</code></pre>
+
 bq. Creates a Django app directory structure for the given app name in the current directory or the given destination.
-bq. By default, the new directory contains a models.py file and other app template files. If only the app name is given, the app directory will be created in the current working directory.
+By default, the new directory contains a models.py file and other app template files. If only the app name is given, the app directory will be created in the current working directory.
+在此資料夾創立了 note 的資料夾，裡面包含 Django 基本的 app 內容。
+
+<pre><code>
+replace the following codes to misdj/note/models.py
+from django.db import models
 
 
+
+class Note(models.Model):
+    subject = models.CharField(max_length=200)
+</code></pre>
+
+<pre><code>
+add 'note' to line 41 at misdj/misdj/settings.py
+
+'note', #加入這行
+
+</code></pre>
+
+save all files
+
+<pre><code>./manage.py makemigrations
+./manage.py migrate
+
+#如果沒存成功會顯示 No changes detected</code></pre>
+Q 不太懂這部?
+
+Adding one line at misdj/admin
+<pre><code>
+
+from django.contrib import admin, #加這行
+from .models import Note
+
+admin.site.register(Note)
+</code></pre>
+
+到後台看是否有增加 note 功能
+http://127.0.0.1:8000/admin
