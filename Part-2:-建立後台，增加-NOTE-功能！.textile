@@ -61,21 +61,33 @@ bq. Creates a Django app directory structure for the given app name in the curre
 By default, the new directory contains a models.py file and other app template files. If only the app name is given, the app directory will be created in the current working directory.
 在此資料夾創立了 note 的資料夾，裡面包含 Django 基本的 app 內容。
 
-<pre><code>
 replace the following codes to misdj/note/models.py
+<pre><code>
 from django.db import models
 
 
 
 class Note(models.Model):
     subject = models.CharField(max_length=200)
+
+    def __str__(self):
+        return self.subject
 </code></pre>
 
-<pre><code>
 add 'note' to line 41 at misdj/misdj/settings.py
+<pre><code>
+# Application definition
 
-'note', #加入這行
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
 
+    'note', # 加這一行
+]
 </code></pre>
 
 save all files
@@ -94,6 +106,8 @@ from .models import Note
 
 admin.site.register(Note)
 </code></pre>
+
+
 
 到後台看是否有增加 note 功能
 http://127.0.0.1:8000/admin
