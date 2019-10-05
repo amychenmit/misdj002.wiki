@@ -1,5 +1,5 @@
 造訪 https://github.com/twoutlook/misdj002
-copy .gitignore to your project
+copy .gitignore to your local folder
 
 HOMEWORK: 看不懂，老爸的註解捏～＊Ｕ＊～
 <pre><code># 參考 https://tutorial.djangogirls.org/en/deploy/
@@ -61,3 +61,11 @@ class Note(models.Model):
 
 測試 import & export 功能＾＿＾
 並且確認前台也同步更新
+
+### 將本地代碼上傳到 github 的組合拳 
+<pre><code>- git add .
+- git status
+- git commit -m"implement import-export"
+- git status
+- git push -u origin master</code></pre>
+
