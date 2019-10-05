@@ -8,9 +8,13 @@
 
 
 
-?___? 這是在做啥咪
+?___? 這是在做啥咪? 運行時，注意上下兩窗口的變化?
 <pre><code>
 ./manage.py migrate
+</code></pre>
+
+創建後台帳號密碼
+<pre><code>
 ./manage.py createsuperuser
 
 #manage.py: 一个让你用各种方式管理 Django 项目的命令行工具。
