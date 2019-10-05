@@ -1,0 +1,5 @@
+轉換語言
+
+<pre><code>edit settings.py
+
+LANGUAGE_CODE = 'zh-hans'</code></pre>
