@@ -1,7 +1,7 @@
 造訪 https://github.com/twoutlook/misdj002
 copy .gitignore to your project
 
-HOMEWORK: 看不懂＊Ｕ＊～
+HOMEWORK: 看不懂，老爸的註解捏～＊Ｕ＊～
 <pre><code># 參考 https://tutorial.djangogirls.org/en/deploy/
 *.pyc
 *~
