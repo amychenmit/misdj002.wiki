@@ -54,3 +54,9 @@ pwd
 開啟 Server
 <pre><code>./manage.py runserver</code></pre>
 #關閉 $Control+C
+
+轉換語言
+<pre><code>edit settings.py
+
+LANGUAGE_CODE = 'zh-hans'</code></pre>
+#繁體中文: hant
