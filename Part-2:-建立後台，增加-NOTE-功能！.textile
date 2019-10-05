@@ -34,7 +34,8 @@ bq. 確定基礎 function 可以運作
 
 bq. create a new repository name it misdj003
 複製 command line *一定要複製你自己的喔～輸入至終端機
-成功後 github 會有一個檔案『README』，代表已經連結成功
+成功後 github 會有一個檔案『README』
+git remote -v 可以看是否同步
 
 把本機的東西持續同步到 git
 <pre><code>
