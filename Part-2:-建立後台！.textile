@@ -1,0 +1,26 @@
+將依照這個節奏：https://tutorial.djangogirls.org/en/django_start_project/
+
+
+再開啟另一個 Terminal，啟動虛擬環境：
+<pre><code>. venv/bin/activate</code></pre>
+#確定到有虛擬資料夾的位置再啟動
+
+?___? 這是在做啥咪
+<pre><code>
+./manage.py migrate
+(venv) $ ./manage.py createsuperuser
+
+#manage.py: 一个让你用各种方式管理 Django 项目的命令行工具。你可以阅读 django-admin and manage.py 获取所有 manage.py 的细节。
+</code></pre>
+
+###用戶名自己設定
+創一個管理員帳號，建好了以後，用剛才的帳密登入：
+http://127.0.0.1:8000/admin/login/?next=/admin/
+
+再新增一個用戶叫 user01 
+底下的『有效』和『人員狀態』要打勾
+
+確定基礎 function 可以運作
+
+
+

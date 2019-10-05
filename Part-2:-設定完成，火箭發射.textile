@@ -1,9 +1,0 @@
-將依照這個節奏：https://tutorial.djangogirls.org/en/django_start_project/
-
-
-再開啟另一個 Terminal，啟動虛擬環境：
-<pre><code>. venv/bin/activate</code></pre>
-#確定到有虛擬資料夾的位置再啟動
-
-<pre><code>./manage.py migrate
-</code></pre>
