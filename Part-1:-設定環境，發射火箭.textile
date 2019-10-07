@@ -64,4 +64,6 @@ pwd
 LANGUAGE_CODE = 'zh-hans'
 #繁體中文: hant
 </code></pre>
+
+在本地的網站就完成了，這個 Terminal 就會顯示 Server 的資訊。
 
