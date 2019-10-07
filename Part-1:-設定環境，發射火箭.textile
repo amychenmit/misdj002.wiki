@@ -58,6 +58,7 @@ pwd
 至 http://127.0.0.1:8000/ 應該就可以看到火箭發射了！
 
 至編輯器轉換語言
+選取資料夾：/Users/chenmeijun/misdj/
 <pre><code>edit settings.py
 
 LANGUAGE_CODE = 'zh-hans'
