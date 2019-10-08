@@ -14,7 +14,7 @@ bq. 欲瞭解目前已加進來的遠端版本控制倉庫，可執行 git remot
 <pre><code>
 cp -R misdj001 misdj002
 </code></pre>
-?這裡的 R 是指 Recursively?
+?這裡的 R 是指 repository?
 
 取消與 001 的遠端關係
 <pre><code>
