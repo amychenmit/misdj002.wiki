@@ -4,15 +4,13 @@
 <pre><code>git clone https://github.com/leanneshen1/misdj001</code></pre>
 
 再開啟另一個 Terminal，啟動虛擬環境，繼續編輯程式：
-<pre><code>
-#確定到有虛擬資料夾的位置再啟動
-. venv/bin/activate</code></pre>
+<pre><code>. venv/bin/activate</code></pre>
+bq. #確定到有虛擬資料夾的位置再啟動
 
-
-?___? 這是在做啥咪? 運行時，注意上下兩窗口的變化?
 <pre><code>
 ./manage.py migrate
 </code></pre>
+bq. ?___? 不太懂 migrate 的用處 
 
 創建後台帳號密碼
 <pre><code>
