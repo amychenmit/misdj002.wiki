@@ -37,6 +37,8 @@ bq. create a new repository name it misdj003
 成功後 github 會有一個檔案『README』
 git remote -v 可以看是否同步
 
+<pre><code>git clone https://github.com/amychenmit/容器名稱.git</code></pre>
+
 把本機的東西持續同步到 git
 <pre><code>
 git add .
