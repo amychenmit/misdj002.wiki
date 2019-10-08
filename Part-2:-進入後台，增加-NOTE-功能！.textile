@@ -13,12 +13,9 @@ bq. #確定到有虛擬資料夾的位置再啟動
 bq. ?___? 不太懂 migrate 的用處 
 
 創建後台帳號密碼
-<pre><code>
-./manage.py createsuperuser
-
+<pre><code>./manage.py createsuperuser</code></pre>
 #manage.py: 一个让你用各种方式管理 Django 项目的命令行工具。
 获取所有 manage.py 的细节: https://docs.djangoproject.com/zh-hans/2.2/ref/django-admin/
-</code></pre>
 
 bq. ###用戶名自己設定
 創一個管理員帳號，建好了以後，用剛才的帳密登入：
