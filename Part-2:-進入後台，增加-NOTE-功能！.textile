@@ -7,9 +7,7 @@
 <pre><code>. venv/bin/activate</code></pre>
 bq. #確定到有虛擬資料夾的位置再啟動
 
-<pre><code>
-./manage.py migrate
-</code></pre>
+<pre><code>./manage.py migrate</code></pre>
 bq. ?___? 不太懂 migrate 的用處 
 
 創建後台帳號密碼
