@@ -69,4 +69,6 @@ LANGUAGE_CODE = 'zh-hans'
 </code></pre>
 
 在本地的網站就完成了，這個 Terminal 就會顯示 Server 的資訊。
+
+
 
