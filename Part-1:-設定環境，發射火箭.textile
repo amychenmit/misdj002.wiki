@@ -21,6 +21,9 @@ ls
 #確認你的工作目錄，而且是空的。
 </code></pre>
 
+bq. 路徑延伸學習：
+https://djangogirlstaipei.herokuapp.com/tutorials/command-line/?os=osx
+
 建立虚擬環境
 
 <pre><code>
@@ -29,11 +32,13 @@ ls
 #建立虚擬環境，並確認裡面只有一個 venv 資料夾
 
 . venv/bin/activate
-#啟動虛擬環境 ---> Q.這個虛擬環境是要做啥用？
+</code></pre>
+
+bq. #啟動虛擬環境 ---> Q.這個虛擬環境是要做啥用？
 這是一個獨立的資料夾，並且裡面裝好了特定版本的 Python，以及一系列相關的套件。
 不同的應用程式可以使用不同的虛擬環境。
 https://docs.python.org/zh-tw/3/tutorial/venv.html
-</code></pre>
+
 
 安裝 Django
 <pre><code>
