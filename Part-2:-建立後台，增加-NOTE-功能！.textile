@@ -37,9 +37,7 @@ bq. create a new repository name it misdj003
 成功後 github 會有一個檔案『README』
 git remote -v 可以看是否同步
 
-<pre><code>git clone https://github.com/amychenmit/容器名稱.git</code></pre>
-
-把本機的東西持續同步到 git
+把本機的東西持續同步到 git misdj003 的容器中
 <pre><code>
 git add .
 git status
@@ -56,6 +54,9 @@ https://gitbook.tw/chapters/using-git/add-to-git.html
 
 bq. 如果是要上傳現存專案，則依照「push an existing repository from the command line」選項進行。
 也就是裡面說的『git push -u origin master』
+
+下載 003 容器
+<pre><code>git clone https://github.com/amychenmit/容器名稱.git</code></pre>
 
 @misdj directory
 <pre><code>./manage.py startapp note</code></pre>
