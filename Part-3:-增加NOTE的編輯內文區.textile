@@ -33,11 +33,11 @@ git remote -v 即可確認是否連結成功。
 
 再把本機的資料更新上去：
 
-<pre><code>- git add .
-- git status
-- git commit -m"你的註釋"
-- git status
-- git push -u origin master</code></pre>
+<pre><code>git add .
+git status
+git commit -m"首次上傳"
+git status
+git push -u origin master</code></pre>
 
 -----------------------------------------------------------
 
