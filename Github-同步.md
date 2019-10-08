@@ -1,6 +1,6 @@
 同步 github 和 終端機
 
-bq. create a new repository name it misdj003
+create a new repository name it misdj003
 複製 command line *一定要複製你自己的喔～輸入至終端機
 
 <pre><code>echo "# misdj001" >> README.md
