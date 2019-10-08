@@ -1,7 +1,7 @@
 將依照這個節奏：https://tutorial.djangogirls.org/en/django_start_project/
 
 @misdj 下載 001 容器
-<pre><code>git clone https://github.com/amychenmit/容器名稱.git</code></pre>
+<pre><code>git clone https://github.com/leanneshen1/misdj001</code></pre>
 
 再開啟另一個 Terminal，啟動虛擬環境，繼續編輯程式：
 <pre><code>
