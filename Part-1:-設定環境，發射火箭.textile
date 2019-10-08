@@ -51,7 +51,7 @@ pwd
 #確定檔案狀態＆位置 /Users/chenmeijun/misdj/misdj
 </code></pre>
 
-安裝 django project
+下載 django 教學會用到的 misdj 資料夾
 <pre><code>django-admin startproject misdj</code></pre>
 
 開啟 Server
