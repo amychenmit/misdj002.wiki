@@ -24,10 +24,10 @@ git push -u origin master
 #misdj 資料夾、db.sqlite3、manage.py 都更新到 github 了！
 </code></pre>
 
-bq. git add . --> .=all , add all file to 暫存區
+> git add . --> .=all , add all file to 暫存區
 git status --> 確定狀態
 git commit -m"INIT" --> commit 提交, m"INIT" memo 做了什麼事情，之後就可以檢查：Ｄ！
 https://gitbook.tw/chapters/using-git/add-to-git.html
 
-bq. 如果是要上傳現存專案，則依照「push an existing repository from the command line」選項進行。
+> 如果是要上傳現存專案，則依照「push an existing repository from the command line」選項進行。
 也就是 github 的指令『git push -u origin master』
