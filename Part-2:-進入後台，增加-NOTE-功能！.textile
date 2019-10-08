@@ -1,11 +1,12 @@
 將依照這個節奏：https://tutorial.djangogirls.org/en/django_start_project/
 
+@misdj 下載 001 容器
+<pre><code>git clone https://github.com/amychenmit/容器名稱.git</code></pre>
 
 再開啟另一個 Terminal，啟動虛擬環境，繼續編輯程式：
 <pre><code>
 #確定到有虛擬資料夾的位置再啟動
 . venv/bin/activate</code></pre>
-
 
 
 ?___? 這是在做啥咪? 運行時，注意上下兩窗口的變化?
@@ -29,9 +30,6 @@ bq. 再新增一個用戶叫 user01
 底下的『有效』和『人員狀態』要打勾
 
 bq. 確定基礎 function 可以運作
-
-下載 003 容器
-<pre><code>git clone https://github.com/amychenmit/容器名稱.git</code></pre>
 
 @misdj directory
 <pre><code>./manage.py startapp note</code></pre>
