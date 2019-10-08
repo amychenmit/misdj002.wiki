@@ -51,6 +51,9 @@ pwd
 #確定檔案狀態＆位置 /Users/chenmeijun/misdj/misdj
 </code></pre>
 
+安裝 django project
+<pre><code>django-admin startproject misdj</code></pre>
+
 開啟 Server
 <pre><code>./manage.py runserver
 #關閉 $Control+C</code></pre>
