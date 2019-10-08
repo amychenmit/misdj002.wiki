@@ -31,3 +31,7 @@ https://gitbook.tw/chapters/using-git/add-to-git.html
 
 > 如果是要上傳現存專案，則依照「push an existing repository from the command line」選項進行。
 也就是 github 的指令『git push -u origin master』
+
+其他常用語法：
+<pre><code>git remote -v #確認同步狀態
+rm -fr .git #解除遠端關係</code></pre>
