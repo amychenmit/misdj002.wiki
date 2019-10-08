@@ -39,6 +39,11 @@ bq. #啟動虛擬環境 ---> Q.這個虛擬環境是要做啥用？
 不同的應用程式可以使用不同的虛擬環境。
 https://docs.python.org/zh-tw/3/tutorial/venv.html
 
+依照 venv 資料夾的位置，要下不同的指令
+<pre><code>. ../venv/bin/activate
+OR
+source ../venv/bin/activate</code></pre>
+
 
 安裝 Django
 <pre><code>
