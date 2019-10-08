@@ -34,6 +34,14 @@ bq. 確定基礎 function 可以運作
 
 bq. create a new repository name it misdj003
 複製 command line *一定要複製你自己的喔～輸入至終端機
+
+<pre><code>echo "# misdj001" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin https://github.com/leanneshen1/misdj001.git
+git push -u origin master</code></pre>
+
 成功後 github 會有一個檔案『README』
 git remote -v 可以看是否同步
 
