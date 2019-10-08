@@ -1,9 +1,9 @@
 課前準備：
-* 安裝 Python --> https://tutorial.djangogirls.org/en/installation/#virtual-environment
+* 安裝 Python & git --> https://djangogirlstaipei.herokuapp.com/tutorials/installation/?os=osx
 #確認版本 $python3 , 確認ok就可以 $quit() 
-* 註冊 github 帳號 --> https://github.com/
 * 安裝 git --> https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 #確認是否有 $git --version
+* 註冊 github 帳號 --> https://github.com/
 * 安裝 編輯器 visualstudio --> https://code.visualstudio.com/Download
 
 
