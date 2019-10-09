@@ -83,5 +83,21 @@ source ../venv/bin/activate # source 運行，兩個資料夾前的 venv...
 ./manage.py runserver
 </code></pre>
 
+效果
+<pre><code>(venv) leanneshendeMacBook-Air:misdj002 leanneshen$ ./manage.py makemigrations
+Migrations for 'note':
+  note/migrations/0002_auto_20191009_0320.py
+    - Add field detail to note
+    - Add field seq to note
+(venv) leanneshendeMacBook-Air:misdj002 leanneshen$ ./manage.py migrate
+./manage.py makemigrations
+Operations to perform:
+  Apply all migrations: admin, auth, contenttypes, note, sessions
+Running migrations:
+  Applying note.0002_auto_20191009_0320... OK
+(venv) leanneshendeMacBook-Air:misdj002 leanneshen$ ./manage.py makemigrations
+No changes detected
+</code></pre>
+
 【歡呼】編輯內文區在後台可以使用！
 
