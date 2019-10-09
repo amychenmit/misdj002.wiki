@@ -30,7 +30,7 @@ edit misdj/urls.py
 #橘色的字不要動喔～
 <pre><code>
 from django.contrib import admin
-from django.urls import path,include, #讓NOTE在網頁上顯示
+from django.urls import path,include #讓NOTE在網頁上顯示
 
 urlpatterns = [
     path('admin/', admin.site.urls),
