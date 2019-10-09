@@ -38,5 +38,16 @@ urlpatterns = [
 ]
 </code></pre>
 
+最後一步，讓筆記的部分顯示
+<pre><code><h1><br>Amy's Note</h1>
+
+
+{% for x in list %}
+<hr>
+<h3>{{x.subject}}</h3>
+<pre>{{x.detail|linebreaks}}</pre>
+
+{% endfor %}</code></pre>
+
 可以查看前端，應該就成功啦～
 http://127.0.0.1:8000/
