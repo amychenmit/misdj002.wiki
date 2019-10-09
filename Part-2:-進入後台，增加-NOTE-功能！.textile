@@ -86,9 +86,18 @@ save all files
 ./manage.py migrate
 
 #如果沒存成功會顯示 No changes detected</code></pre>
-Q 不太懂這部?
+<pre><code>eanneshen$ ./manage.py makemigrations
+Migrations for 'note':
+  note/migrations/0001_initial.py
+    - Create model Note
+(venv) leanneshendeMacBook-Air:misdj leanneshen$ ./manage.py migrate
+Operations to perform:
+  Apply all migrations: admin, auth, contenttypes, note, sessions
+Running migrations:
+  Applying note.0001_initial... OK
+</code></pre>
 
-Adding one line at misdj/admin
+Adding one line at misdj/note/admin
 <pre><code>
 
 from django.contrib import admin, #加這行
