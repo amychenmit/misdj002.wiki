@@ -54,8 +54,7 @@ By default, the new directory contains a models.py file and other app template f
 在此資料夾創立了 note 的資料夾，裡面包含 Django 基本的 app 內容。
 
 replace the following codes to misdj/note/models.py
-<pre><code>
-from django.db import models
+<pre><code>from django.db import models
 
 
 
@@ -63,8 +62,7 @@ class Note(models.Model):
     subject = models.CharField(max_length=200)
 
     def __str__(self):
-        return self.subject
-</code></pre>
+        return self.subject</code></pre>
 
 add 'note' to line 41 at misdj/misdj/settings.py
 <pre><code>
