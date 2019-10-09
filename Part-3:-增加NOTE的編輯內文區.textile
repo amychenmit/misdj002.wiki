@@ -1,4 +1,4 @@
-下載已存在的『倉庫』並遠端它：
+下載已存在的『倉庫』：
 
 <pre><code>
 git clone https://github.com/amychenmit/misdj001.git
