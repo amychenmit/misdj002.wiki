@@ -46,3 +46,9 @@ urlpatterns = [
 
 可以查看前端，應該就成功啦～
 http://127.0.0.1:8000/
+
+
+【美化前端網頁顯示】
+Get 2 files to your local project, then run your local server.
+https://github.com/twoutlook/misdj002/tree/master/note/templates/note
+
