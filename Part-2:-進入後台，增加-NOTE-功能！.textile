@@ -83,6 +83,10 @@ save all files
 ./manage.py migrate
 
 #如果沒存成功會顯示 No changes detected</code></pre>
+
+bq. When you add new apps to INSTALLED_APPS, be sure to run manage.py migrate, optionally making migrations for them first with manage.py makemigrations.
+
+成功：
 <pre><code>eanneshen$ ./manage.py makemigrations
 Migrations for 'note':
   note/migrations/0001_initial.py
