@@ -1,65 +1,3 @@
-下載已存在的『倉庫』：
-
-<pre><code>
-git clone https://github.com/amychenmit/misdj001.git
-cd misdj001
-git remote -v
-
-#這表示這裡的版本控制
-</code></pre>
-
-bq. 欲瞭解目前已加進來的遠端版本控制倉庫，可執行 git remote 命令。 它會列出當初加入遠端版本控制倉庫時指定的名稱。 若目前所在版本控制倉庫是從其它版本控制倉庫複製過來的，至少應該看到 origin，也就是 Git 複製版本控制倉庫時預設名字
-
-複製在本機 001 的項目並命名為 002
-<pre><code>
-cp -R misdj001 misdj002
-</code></pre>
-?這裡的 R 是指 repository?
-
-取消與 001 的版本控制關係
-<pre><code>cd misdj002 
-git remote -v 
-rm -fr .git 
-git remote -v 
-</code></pre>
-
-bq. 先到002資料夾
-第一個git remote -v 確認一下版本控制的狀態
-rm -fr .git解除版本控制的狀態
-再次確認版本控制的狀態
-
-詳細結果為：
-<pre><code>leanneshen$ git remote -v 
-origin https://github.com/leanneshen1/misdj001.git (fetch)
-origin https://github.com/leanneshen1/misdj001.git (push)
-(venv) leanneshendeMacBook-Air:misdj002 leanneshen$ rm -fr .git 
-(venv) leanneshendeMacBook-Air:misdj002 leanneshen$ git remote -
-fatal: 不是一个 git 仓库（或者任何父目录）：.git
-</code></pre>
-
-再次在 github 創立 002 的 repository 並讓彼此串連
-
-bq. create a new repository name it misdj003
-複製 command line *一定要複製你自己的喔～輸入至終端機
-成功後確認 github 有 readme 資料
-git remote -v 即可確認是否連結成功。
-
-再把本機的資料更新上去：
-
-<pre><code>git add .
-git status
-git commit -m"首次上傳"
-git status
-git push -u origin master</code></pre>
-
------------------------------------------------------------
-
-Edit README:
-<pre><code>
-#misdj001
-#misdj002 進入下一階段（歡呼）
-</code></pre>
-
 Edit misdj002/note/models.py:
 <pre><code>
 from django.db import models
@@ -74,13 +12,15 @@ class Note(models.Model):
         return self.subject
 </code></pre>
 
+確定在虛擬狀態，如果沒有要啟動：
+<pre><code>ls -l
+source ../venv/bin/activate</code></pre>
+bq. source:運行, .. 兩個資料夾前可以找到的 venv
+
 <pre><code>
-ls -l
-source ../venv/bin/activate # source 運行，兩個資料夾前的 venv... 
 ./manage.py makemigrations
 ./manage.py migrate
 ./manage.py makemigrations
-./manage.py runserver
 </code></pre>
 
 效果
@@ -99,5 +39,7 @@ Running migrations:
 No changes detected
 </code></pre>
 
-【歡呼】編輯內文區在後台可以使用！
+啟動 server
+<pre><code>./manage.py runserver</code></pre>
 
+【歡呼】編輯內文區在後台可以使用！
