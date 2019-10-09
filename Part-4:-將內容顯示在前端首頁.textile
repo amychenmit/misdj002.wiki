@@ -22,8 +22,7 @@ def index(request):
 </code></pre>
 
 new file templates/note/index.html
------------------------------
-<h1><br>Amy's Note</h1>
+<pre><code><h1><br>Amy's Note</h1>
 
 
 {% for x in list %}
@@ -31,8 +30,7 @@ new file templates/note/index.html
 <h3>{{x.subject}}</h3>
 <pre>{{x.detail|linebreaks}}</pre>
 
-{% endfor %}
------------------------------
+{% endfor %}</code></pre>
 
 edit misdj/urls.py
 #橘色的字不要動喔～
