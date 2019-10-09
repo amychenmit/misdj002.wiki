@@ -16,12 +16,25 @@ cp -R misdj001 misdj002
 </code></pre>
 ?這裡的 R 是指 repository?
 
-取消與 001 的遠端關係
-<pre><code>
-cd misdj002 #先到002資料夾
-git remote -v #確認一下remote的情形
-rm -fr .git #解除遠端關係
-git remote -v #再次確認remote關係
+取消與 001 的版本控制關係
+<pre><code>cd misdj002 
+git remote -v 
+rm -fr .git 
+git remote -v 
+</code></pre>
+
+bq. 先到002資料夾
+第一個git remote -v 確認一下版本控制的狀態
+rm -fr .git解除版本控制的狀態
+再次確認版本控制的狀態
+
+詳細結果為：
+<pre><code>leanneshen$ git remote -v 
+origin https://github.com/leanneshen1/misdj001.git (fetch)
+origin https://github.com/leanneshen1/misdj001.git (push)
+(venv) leanneshendeMacBook-Air:misdj002 leanneshen$ rm -fr .git 
+(venv) leanneshendeMacBook-Air:misdj002 leanneshen$ git remote -
+fatal: 不是一个 git 仓库（或者任何父目录）：.git
 </code></pre>
 
 再次在 github 創立 002 的 repository 並讓彼此串連
