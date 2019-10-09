@@ -5,7 +5,7 @@
 bq. #確定到有虛擬資料夾的位置再啟動
 
 <pre><code>./manage.py migrate</code></pre>
-bq. 待 Study: migrate
+bq. migrate：把 model 實現在數據庫中
 
 <pre><code>Operations to perform:
   Apply all migrations: admin, auth, contenttypes, sessions
