@@ -19,9 +19,7 @@ bq. source:運行, .. 兩個資料夾前可以找到的 venv
 
 <pre><code>
 ./manage.py makemigrations
-./manage.py migrate
-./manage.py makemigrations
-</code></pre>
+./manage.py migrate</code></pre>
 
 效果
 <pre><code>(venv) leanneshendeMacBook-Air:misdj002 leanneshen$ ./manage.py makemigrations
@@ -35,8 +33,6 @@ Operations to perform:
   Apply all migrations: admin, auth, contenttypes, note, sessions
 Running migrations:
   Applying note.0002_auto_20191009_0320... OK
-(venv) leanneshendeMacBook-Air:misdj002 leanneshen$ ./manage.py makemigrations
-No changes detected
 </code></pre>
 
 啟動 server
