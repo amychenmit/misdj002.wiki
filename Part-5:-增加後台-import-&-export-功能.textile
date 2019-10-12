@@ -1,3 +1,5 @@
+<pre><code>pip install django-import-export</code></pre>
+
 造訪 https://github.com/twoutlook/misdj002
 copy .gitignore to your local folder
 
